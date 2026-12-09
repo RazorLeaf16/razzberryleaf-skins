@@ -1,5 +1,26 @@
 # Skins I've made so far. Almost all skin elements are made by me! <3
 
+# [404 leaf](https://ulric.s-ul.eu/7W2MiCSd) (12/8/2026)
+<img width="1920" height="1080" alt="screenshot391" src="https://github.com/user-attachments/assets/cc9545c8-e959-4214-a1ee-06b00fc83bbf" />
+
+# [rafis leaf](https://ulric.s-ul.eu/fPlnaOcp) (12/8/2026)
+<img width="1920" height="1080" alt="screenshot394" src="https://github.com/user-attachments/assets/5800f263-340d-4ef2-80de-9cace1d6e126" />
+
+# [whitecatstia](https://ulric.s-ul.eu/Y4VHXsjO) | whitecat x aristia (12/8/2026)
+<img width="1920" height="1080" alt="screenshot390" src="https://github.com/user-attachments/assets/eb65e0d4-985f-4713-b1f8-4d4c71227327" />
+
+# [swiat wewnetrzny](https://ulric.s-ul.eu/qjTAvpYZ) | blem edit (12/8/2026)
+<img width="1920" height="1080" alt="screenshot393" src="https://github.com/user-attachments/assets/aa46c6f8-8094-42f2-9189-83c75e9c9cf8" />
+
+# [azerino leaf](https://ulric.s-ul.eu/1vYxqsbQ) (12/8/2026)
+<img width="1920" height="1080" alt="screenshot392" src="https://github.com/user-attachments/assets/e3d8266d-3442-4b59-8c31-3fbcd84a9859" />
+
+# [chitantda2](https://ulric.s-ul.eu/vtSHvJZt) (12/8/2026)
+<img width="1920" height="1080" alt="screenshot377" src="https://github.com/user-attachments/assets/0167721d-e0a2-4aae-af81-f3db433578bb" />
+
+# [third worlds](https://ulric.s-ul.eu/cQrWwnlO) (12/8/2026)
+<img width="1920" height="1080" alt="screenshot395" src="https://github.com/user-attachments/assets/a8d32ee2-b509-4d7d-8177-fe9ebc63de9e" />
+
 # [leafidkname v2](https://ulric.s-ul.eu/gYykUY4t) (8/26/2026)
 <img width="1920" height="1080" alt="screenshot330" src="https://github.com/user-attachments/assets/4068811d-3144-48b5-a9ab-f60e99fc2180" />
 
