@@ -1,5 +1,8 @@
 # Skins I've made so far. Almost all skin elements are made by me! <3
 
+# [leafidkpro](https://ulric.s-ul.eu/ImLVKgbN)
+<img width="1920" height="1080" alt="screenshot396" src="https://github.com/user-attachments/assets/b6b79f4c-3721-475b-a292-d55f78d98cf1" />
+
 # [404 leaf](https://ulric.s-ul.eu/7W2MiCSd) (12/8/2026)
 <img width="1920" height="1080" alt="screenshot391" src="https://github.com/user-attachments/assets/cc9545c8-e959-4214-a1ee-06b00fc83bbf" />
 
