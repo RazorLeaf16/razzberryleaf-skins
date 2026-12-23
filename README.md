@@ -1,5 +1,8 @@
 # Skins I've made so far. Almost all skin elements are made by me! <3
 
+# [dltzk](https://ulric.s-ul.eu/6opYHprC) (12/23/2026)
+<img width="1920" height="1080" alt="screenshot414" src="https://github.com/user-attachments/assets/2e8d4af2-6448-487c-ab30-5aa48e75bc2c" />
+
 # [leafidkpro](https://ulric.s-ul.eu/ImLVKgbN) (12/8/2026)
 <img width="1920" height="1080" alt="screenshot396" src="https://github.com/user-attachments/assets/b6b79f4c-3721-475b-a292-d55f78d98cf1" />
 
